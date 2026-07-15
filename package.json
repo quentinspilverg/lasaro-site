@@ -1,0 +1,7 @@
+{
+  "name": "lasaro-joyas",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tienda online LÁSARO — joyas personalizadas con grabado láser",
+  "engines": { "node": ">=18" }
+}

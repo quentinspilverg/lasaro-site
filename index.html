@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LÁSARO — Joyas personalizadas con grabado láser</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Dancing+Script:wght@500;700&family=Playfair+Display:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- BARRA SUPERIOR -->
+<div class="topbar">
+  <span>🚚 Envíos desde $2.500</span>
+</div>
+
+<!-- HEADER -->
+<header class="header" id="header">
+  <button class="nav-toggle" id="navToggle" aria-label="Abrir menú">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav class="nav nav-left" id="navLeft">
+    <a href="#productos">Productos</a>
+    <a href="#personalizar">Personalizar</a>
+    <a href="#envios">Envíos</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <a href="#" class="logo"><img src="images/logo.jpg" alt="LÁSARO" class="logo-img"></a>
+
+  <div class="header-icons">
+    <a href="https://wa.me/56940922140" target="_blank" class="icon-btn" aria-label="WhatsApp" title="WhatsApp">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.5A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .9.9-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1-.2.2-.7.8-.8 1-.2.2-.3.2-.5.1a6.7 6.7 0 0 1-2-1.2 7.4 7.4 0 0 1-1.4-1.7c-.1-.2 0-.4.1-.5l.4-.4.2-.4c.1-.1 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.6-.4h-.5c-.2 0-.4.1-.6.3a2.7 2.7 0 0 0-.9 2c0 1.2.9 2.3 1 2.5.1.2 1.8 2.8 4.4 3.8.6.3 1.1.4 1.5.5.6.2 1.2.2 1.6.1.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.4-.3z"/></svg>
+    </a>
+    <button class="icon-btn cart-btn" id="cartBtn" aria-label="Carrito">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="currentColor" d="M7 18a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm10 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4zM7.2 14h9.6a1 1 0 0 0 .96-.73l2.1-7.5A1 1 0 0 0 18.9 4.5H6.1L5.6 2H2v2h2.1l3.1 12.1A1 1 0 0 0 8.16 17h9.68v-2H8.16L7.2 14z"/></svg>
+      <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow">Joyas personalizadas</p>
+    <h1>Tus recuerdos<br>convertidos en<br><span class="gold">joyas eternas</span></h1>
+    <p class="hero-sub">Fotografías y mensajes grabados para siempre.</p>
+    <div class="hero-actions">
+      <a href="#personalizar" class="btn btn-gold">Personalizar ahora</a>
+      <a href="#galeria" class="btn btn-outline">Ver ejemplos ›</a>
+    </div>
+  </div>
+  <div class="hero-media">
+    <img src="images/collar_carta_mensaje_oculto.jpg" alt="Collar Carta Mensaje Oculto grabado, LÁSARO">
+  </div>
+</section>
+
+<!-- GALERIA -->
+<section class="section" id="galeria">
+  <h2 class="section-title">Ejemplos reales</h2>
+  <div class="gallery" id="gallery">
+    <!-- se llena por JS con las fotos reales de producto -->
+  </div>
+</section>
+
+<!-- PRODUCTOS -->
+<section class="section" id="productos">
+  <h2 class="section-title">Nuestras joyas</h2>
+  <div class="filters" id="filters">
+    <button class="filter-btn active" data-filter="todos">Todos</button>
+    <button class="filter-btn" data-filter="collar">Collares</button>
+    <button class="filter-btn" data-filter="pulsera">Pulseras</button>
+    <button class="filter-btn" data-filter="llavero">Llaveros</button>
+  </div>
+  <div class="products-grid" id="productsGrid">
+    <!-- se llena por JS -->
+  </div>
+</section>
+
+<!-- PERSONALIZADOR -->
+<section class="section personalize-section" id="personalizar">
+  <h2 class="section-title">Personaliza tu joya</h2>
+
+  <div class="personalize-layout">
+
+    <!-- FORMULARIO POR PASOS -->
+    <div class="steps-card">
+      <div class="steps-nav" id="stepsNav">
+        <button class="step-tab active" data-step="1">1. Joya</button>
+        <button class="step-tab" data-step="2">2. Frontal</button>
+        <button class="step-tab" data-step="3">3. Posterior</button>
+        <button class="step-tab" data-step="4">4. Notas</button>
+      </div>
+
+      <!-- PASO 1 -->
+      <div class="step-panel active" data-step="1">
+        <div class="product-select-preview">
+          <img id="productSelectImg" src="" alt="">
+        </div>
+        <label class="field-label">Elige tu joya</label>
+        <select id="productSelect" class="field"></select>
+
+        <label class="field-label">Color</label>
+        <select id="colorSelect" class="field"></select>
+
+        <div class="price-preview">
+          <span>Precio</span>
+          <strong id="basePrice">$0</strong>
+        </div>
+        <button class="btn btn-gold btn-next" data-next="2">Continuar ›</button>
+      </div>
+
+      <!-- PASO 2 -->
+      <div class="step-panel" data-step="2">
+        <label class="field-label">Fotografía frontal (1 imagen, JPG/PNG)</label>
+        <div class="dropzone" id="dropFront">
+          <input type="file" id="frontPhoto" accept="image/jpeg,image/png" hidden>
+          <span>Arrastra tu foto aquí o haz clic para seleccionar</span>
+        </div>
+
+        <label class="field-label">Texto frontal <span class="counter" id="frontTextCounter">0/50</span></label>
+        <input type="text" id="frontText" class="field" maxlength="50" placeholder="Ej: Te amo siempre">
+
+        <label class="field-label">Fuente frontal</label>
+        <select id="frontFont" class="field">
+          <option value="Cinzel, serif">Elegante</option>
+          <option value="'Dancing Script', cursive">Manuscrita</option>
+          <option value="Montserrat, sans-serif">Moderna</option>
+          <option value="'Playfair Display', serif">Clásica</option>
+        </select>
+
+        <div class="step-buttons">
+          <button class="btn btn-outline btn-prev" data-prev="1">‹ Atrás</button>
+          <button class="btn btn-gold btn-next" data-next="3">Continuar ›</button>
+        </div>
+      </div>
+
+      <!-- PASO 3 -->
+      <div class="step-panel" data-step="3">
+        <label class="field-label">Fotografía posterior (1 imagen, opcional)</label>
+        <div class="dropzone" id="dropBack">
+          <input type="file" id="backPhoto" accept="image/jpeg,image/png" hidden>
+          <span>Arrastra tu foto aquí o haz clic para seleccionar</span>
+        </div>
+
+        <label class="field-label">Texto posterior <span class="counter" id="backTextCounter">0/50</span></label>
+        <input type="text" id="backText" class="field" maxlength="50" placeholder="Ej: Siempre juntos">
+
+        <label class="field-label">Fuente posterior</label>
+        <select id="backFont" class="field">
+          <option value="Cinzel, serif">Elegante</option>
+          <option value="'Dancing Script', cursive">Manuscrita</option>
+          <option value="Montserrat, sans-serif">Moderna</option>
+          <option value="'Playfair Display', serif">Clásica</option>
+        </select>
+
+        <div class="step-buttons">
+          <button class="btn btn-outline btn-prev" data-prev="2">‹ Atrás</button>
+          <button class="btn btn-gold btn-next" data-next="4">Continuar ›</button>
+        </div>
+      </div>
+
+      <!-- PASO 4 -->
+      <div class="step-panel" data-step="4">
+        <label class="field-label">Notas especiales <span class="counter" id="notesCounter">0/120</span></label>
+        <textarea id="notes" class="field" maxlength="120" rows="3" placeholder="Ej: Favor centrar los rostros y aumentar contraste."></textarea>
+
+        <label class="field-label">Cantidad</label>
+        <input type="number" id="qty" class="field qty-field" min="1" value="1">
+
+        <div class="step-buttons">
+          <button class="btn btn-outline btn-prev" data-prev="3">‹ Atrás</button>
+          <button class="btn btn-gold" id="addToCart">Añadir al carrito</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- VISTA PREVIA -->
+    <div class="preview-card">
+      <h3>Vista previa</h3>
+      <div class="preview-faces">
+        <div class="preview-face">
+          <div class="locket" id="frontLocket">
+            <img id="frontImgPreview" alt="" hidden>
+            <span class="locket-placeholder" id="frontPlaceholder">Foto</span>
+            <p class="locket-text" id="frontTextPreview"></p>
+          </div>
+          <span class="face-label">Frente</span>
+        </div>
+        <div class="preview-face">
+          <div class="locket" id="backLocket">
+            <img id="backImgPreview" alt="" hidden>
+            <span class="locket-placeholder" id="backPlaceholder">Foto</span>
+            <p class="locket-text" id="backTextPreview"></p>
+          </div>
+          <span class="face-label">Detrás</span>
+        </div>
+      </div>
+      <div class="preview-price">
+        <span>Precio estimado</span>
+        <strong id="previewPrice">$0</strong>
+      </div>
+    </div>
+
+    <!-- ENVIOS -->
+    <div class="shipping-card" id="envios">
+      <h3>Envíos</h3>
+      <p class="shipping-note">Realizamos envíos a todo Chile. El costo se calcula automáticamente según tu comuna al finalizar la compra, en el carrito.</p>
+      <p class="shipping-note">Los tiempos de entrega pueden variar según la región.</p>
+    </div>
+  </div>
+</section>
+
+<!-- BENEFICIOS -->
+<section class="benefits">
+  <div class="benefit"><span class="benefit-icon">◆</span><div><strong>Acero inoxidable</strong><p>De alta calidad</p></div></div>
+  <div class="benefit"><span class="benefit-icon">⬇</span><div><strong>Grabado láser</strong><p>Preciso y duradero</p></div></div>
+  <div class="benefit"><span class="benefit-icon">♥</span><div><strong>Hecho con amor</strong><p>Cada joya es única</p></div></div>
+  <div class="benefit"><span class="benefit-icon">🚚</span><div><strong>Envíos a todo Chile</strong><p>Rápidos y seguros</p></div></div>
+  <div class="benefit"><span class="benefit-icon">☺</span><div><strong>Atención personalizada</strong><p>Estamos para ayudarte</p></div></div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section contact-section" id="contacto">
+  <h2 class="section-title">Contacto</h2>
+  <p class="contact-intro">¿Tienes dudas sobre tu joya o tu pedido? Escríbenos, te respondemos con gusto.</p>
+  <div class="contact-grid">
+    <a href="https://wa.me/56940922140" target="_blank" class="contact-card">
+      <span class="contact-icon">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16.04 3C9.37 3 3.96 8.4 3.96 15.06c0 2.24.6 4.34 1.66 6.15L3 29l7.98-2.56a12.06 12.06 0 0 0 5.06 1.12h.01c6.67 0 12.08-5.4 12.08-12.06C28.13 8.84 22.72 3 16.04 3zm0 21.86h-.01a10 10 0 0 1-5.1-1.4l-.37-.22-3.79 1.21 1.24-3.69-.24-.38a9.93 9.93 0 0 1-1.53-5.32c0-5.5 4.48-9.98 9.98-9.98 5.5 0 9.98 4.48 9.98 9.98s-4.48 9.8-9.96 9.8zm5.48-7.47c-.3-.15-1.77-.87-2.04-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.25-.46-2.38-1.47a8.9 8.9 0 0 1-1.65-2.05c-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.08-.15-.68-1.64-.93-2.24-.24-.58-.49-.5-.68-.51h-.58c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.5s1.07 2.9 1.22 3.1c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.7.63.71.22 1.36.19 1.87.12.57-.09 1.77-.72 2.02-1.42.25-.7.25-1.29.17-1.42-.07-.13-.27-.2-.57-.35z"/></svg>
+      </span>
+      <div>
+        <strong>WhatsApp</strong>
+        <p>+56 9 4092 2140</p>
+      </div>
+    </a>
+
+    <a href="https://instagram.com/lasarojoyeria" target="_blank" class="contact-card">
+      <span class="contact-icon">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M16 3c-3.53 0-3.97.02-5.36.08-1.38.06-2.32.28-3.15.6a6.36 6.36 0 0 0-2.3 1.5 6.36 6.36 0 0 0-1.5 2.3c-.32.83-.54 1.77-.6 3.15C3 11.02 3 11.46 3 15s.02 3.97.08 5.36c.06 1.38.28 2.32.6 3.15a6.36 6.36 0 0 0 1.5 2.3 6.36 6.36 0 0 0 2.3 1.5c.83.32 1.77.54 3.15.6C12.03 28 12.47 28 16 28s3.97-.02 5.36-.08c1.38-.06 2.32-.28 3.15-.6a6.36 6.36 0 0 0 2.3-1.5 6.36 6.36 0 0 0 1.5-2.3c.32-.83.54-1.77.6-3.15.06-1.39.08-1.83.08-5.37s-.02-3.97-.08-5.36c-.06-1.38-.28-2.32-.6-3.15a6.36 6.36 0 0 0-1.5-2.3 6.36 6.36 0 0 0-2.3-1.5c-.83-.32-1.77-.54-3.15-.6C19.97 3.02 19.53 3 16 3zm0 2.16c3.47 0 3.88.02 5.25.08 1.27.06 1.96.27 2.42.44.6.24 1.04.51 1.5.97.46.46.73.9.97 1.5.17.46.38 1.15.44 2.42.06 1.37.08 1.78.08 5.25s-.02 3.88-.08 5.25c-.06 1.27-.27 1.96-.44 2.42-.24.6-.51 1.04-.97 1.5-.46.46-.9.73-1.5.97-.46.17-1.15.38-2.42.44-1.37.06-1.78.08-5.25.08s-3.88-.02-5.25-.08c-1.27-.06-1.96-.27-2.42-.44a4.15 4.15 0 0 1-1.5-.97 4.15 4.15 0 0 1-.97-1.5c-.17-.46-.38-1.15-.44-2.42-.06-1.37-.08-1.78-.08-5.25s.02-3.88.08-5.25c.06-1.27.27-1.96.44-2.42.24-.6.51-1.04.97-1.5.46-.46.9-.73 1.5-.97.46-.17 1.15-.38 2.42-.44 1.37-.06 1.78-.08 5.25-.08zm0 3.68a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+      </span>
+      <div>
+        <strong>Instagram</strong>
+        <p>@lasarojoyeria</p>
+      </div>
+    </a>
+
+    <a href="mailto:fabian.vilchescab@gmail.com" class="contact-card">
+      <span class="contact-icon">
+        <svg viewBox="0 0 32 32" width="26" height="26"><path fill="currentColor" d="M4 8a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8zm2.4.4 9.1 7.2a1 1 0 0 0 1 0l9.1-7.2H6.4zm19.6 1.7-8.8 6.9a3 3 0 0 1-3.6 0L5.8 10.1V24h20V10.1z"/></svg>
+      </span>
+      <div>
+        <strong>Correo</strong>
+        <p>fabian.vilchescab@gmail.com</p>
+      </div>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <img src="images/logo.jpg" alt="LÁSARO" class="footer-logo-img">
+  <p>&copy; 2026 Lásaro Joyas. Todos los derechos reservados.</p>
+  <div class="footer-links">
+    <a href="#">Políticas de envío</a>
+    <a href="#">Términos y condiciones</a>
+    <a href="#">Preguntas frecuentes</a>
+  </div>
+  <div class="footer-social">
+    <a href="https://instagram.com/lasarojoyeria" target="_blank" aria-label="Instagram">
+      <svg viewBox="0 0 32 32" width="18" height="18"><path fill="currentColor" d="M16 3c-3.53 0-3.97.02-5.36.08-1.38.06-2.32.28-3.15.6a6.36 6.36 0 0 0-2.3 1.5 6.36 6.36 0 0 0-1.5 2.3c-.32.83-.54 1.77-.6 3.15C3 11.02 3 11.46 3 15s.02 3.97.08 5.36c.06 1.38.28 2.32.6 3.15a6.36 6.36 0 0 0 1.5 2.3 6.36 6.36 0 0 0 2.3 1.5c.83.32 1.77.54 3.15.6C12.03 28 12.47 28 16 28s3.97-.02 5.36-.08c1.38-.06 2.32-.28 3.15-.6a6.36 6.36 0 0 0 2.3-1.5 6.36 6.36 0 0 0 1.5-2.3c.32-.83.54-1.77.6-3.15.06-1.39.08-1.83.08-5.37s-.02-3.97-.08-5.36c-.06-1.38-.28-2.32-.6-3.15a6.36 6.36 0 0 0-1.5-2.3 6.36 6.36 0 0 0-2.3-1.5c-.83-.32-1.77-.54-3.15-.6C19.97 3.02 19.53 3 16 3zm0 5.84a6.16 6.16 0 1 0 0 12.32 6.16 6.16 0 0 0 0-12.32zm0 10.16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-10.4a1.44 1.44 0 1 1-2.88 0 1.44 1.44 0 0 1 2.88 0z"/></svg>
+    </a>
+    <a href="https://wa.me/56940922140" target="_blank" aria-label="WhatsApp">
+      <svg viewBox="0 0 32 32" width="18" height="18"><path fill="currentColor" d="M16.04 3C9.37 3 3.96 8.4 3.96 15.06c0 2.24.6 4.34 1.66 6.15L3 29l7.98-2.56a12.06 12.06 0 0 0 5.06 1.12h.01c6.67 0 12.08-5.4 12.08-12.06C28.13 8.84 22.72 3 16.04 3z"/></svg>
+    </a>
+    <a href="mailto:fabian.vilchescab@gmail.com" aria-label="Correo">
+      <svg viewBox="0 0 32 32" width="18" height="18"><path fill="currentColor" d="M4 8a2 2 0 0 1 2-2h20a2 2 0 0 1 2 2v16a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8zm2.4.4 9.1 7.2a1 1 0 0 0 1 0l9.1-7.2H6.4z"/></svg>
+    </a>
+  </div>
+</footer>
+
+<!-- CARRITO (drawer) -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Tu carrito</h3>
+    <button id="closeCart" aria-label="Cerrar">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+
+    <div class="cart-shipping">
+      <label class="field-label">Región / zona de entrega</label>
+      <select id="cartRegion" class="field">
+        <option value="">Selecciona tu zona…</option>
+        <option value="2500">Viña del Mar</option>
+        <option value="4000">Región de Valparaíso (fuera de Viña)</option>
+        <option value="5000">Región Metropolitana</option>
+        <option value="7000">1 o 2 regiones de distancia</option>
+        <option value="0">Otras regiones (a consultar)</option>
+      </select>
+      <p class="shipping-cost-line" id="shippingCostLine" hidden>Costo de envío: <strong id="shippingCostValue">$0</strong></p>
+    </div>
+
+    <div class="cart-address" id="cartAddress" hidden>
+      <label class="field-label">Comuna</label>
+      <input type="text" id="cartComuna" class="field" placeholder="Ej: Viña del Mar">
+
+      <div class="address-row">
+        <div>
+          <label class="field-label">Calle</label>
+          <input type="text" id="cartCalle" class="field" placeholder="Ej: Av. Libertad">
+        </div>
+        <div>
+          <label class="field-label">Número</label>
+          <input type="text" id="cartNumero" class="field" placeholder="Ej: 1234">
+        </div>
+      </div>
+
+      <label class="field-label">Tipo de vivienda</label>
+      <select id="cartTipoVivienda" class="field">
+        <option value="Casa">Casa</option>
+        <option value="Departamento">Departamento</option>
+        <option value="Otro">Otro</option>
+      </select>
+
+      <label class="field-label">Indicaciones <span class="counter">(opcional)</span></label>
+      <textarea id="cartIndicaciones" class="field" rows="2" placeholder="Ej: depto 302, dejar en conserjería"></textarea>
+    </div>
+
+    <div class="cart-total">
+      <span>Total</span>
+      <strong id="cartTotal">$0</strong>
+    </div>
+    <button class="btn btn-gold btn-full" id="checkoutBtn">Pagar con tarjeta / transferencia</button>
+    <p class="payment-note">Pago seguro procesado por Flow. Aceptamos tarjetas de todos los bancos, Mach y transferencia.</p>
+  </div>
+</aside>
+
+<!-- LIGHTBOX GALERIA -->
+<div class="lightbox" id="lightbox">
+  <span class="lightbox-close" id="lightboxClose">✕</span>
+  <img id="lightboxImg" src="" alt="">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
